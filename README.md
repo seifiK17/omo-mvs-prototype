@@ -45,6 +45,4 @@ Co prototyp nepokrývá, je popsáno v protokolu ověření (`docs/protokol-over
 - `tests/engine.test.js` – 25 automatických testů akceptačních kritérií; `tests/e2e.playwright.js` – test v prohlížeči
 - `docs/` – protokol ověření a snímek obrazovky
 
-## Poznámka o AI
 
-Kód, testy i dokumentaci vytvořila AI (Claude) podle zadání týmu. Ověření, opravy a zjištěné nesoulady jsou v protokolu. Demo data (knihy, knihovny, čtenáři) jsou vymyšlená.

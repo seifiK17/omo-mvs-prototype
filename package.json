@@ -1,0 +1,8 @@
+{
+  "name": "omo-mvs-prototype",
+  "version": "1.0.0",
+  "description": "Prototyp podpory procesu meziknihovní výpůjční služby (OMO, Úloha 6)",
+  "scripts": { "test": "node --test tests/engine.test.js", "e2e": "node tests/e2e.playwright.js" },
+  "license": "UNLICENSED",
+  "private": true
+}

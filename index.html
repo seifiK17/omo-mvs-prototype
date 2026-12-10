@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MVS prototyp – meziknihovní výpůjční služba</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <h1>MVS prototyp <small>meziknihovní výpůjční služba (TO-BE)</small></h1>
+  <div class="bar">
+    <label>Přihlášený uživatel <select id="user"></select></label>
+    <span class="clock">Čas v simulaci: <b id="clock"></b></span>
+    <span class="timebtns">
+      <button data-time="5m">+5 min</button><button data-time="1d">+1 den</button><button data-time="7d">+7 dní</button><button data-time="30d">+30 dní</button>
+    </span>
+    <button id="reset" class="danger">Obnovit ukázková data</button>
+  </div>
+  <nav id="tabs"></nav>
+</header>
+<div id="msg" role="status" aria-live="polite"></div>
+<main id="view"></main>
+<footer>Prototyp vznikl s podporou AI podle analytického zadání (Úloha 5) a TO-BE modelu (Úloha 4). Rozhraní (katalogy, partner, platba, e-mail) jsou simulovaná. Data jsou jen v prohlížeči (localStorage).</footer>
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
